@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979820261177",
+    "restype": "watchface",
+    "name": "soahc应用锁",
+    "description": "一个简单便捷的应用锁，支持小米手环10pro 3.101.043固件。安装后，它能给快应用和系统原生应用逐个上锁：打开被锁的应用时，解锁键盘会直接盖在应用画面上，不跳页，也不会重新拉起应用；解锁后退出再进入，应用会重新上锁。它支持 4–16 位密码、单独应用锁、右滑返回，并提供关于页；设置入口会直接出现在系统设置列表里，常驻内存占用较低。",
+    "preview": [
+      "media/1000033493.jpg",
+      "media/1000033494.jpg",
+      "media/1000033495.jpg"
+    ],
+    "icon": "media/1000033482.webp",
+    "cover": "media/1000033483.png",
+    "author": [
+      {
+        "name": "sm",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.2.93",
+      "file_name": "downloads/soahc应用锁-10Pro-3.101.043-0.5.33.bin",
+      "versionCode": 66141
+    }
+  },
+  "ext": {}
+}

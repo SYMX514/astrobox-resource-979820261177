@@ -10,7 +10,7 @@
       "media/1000033495.jpg"
     ],
     "icon": "media/1000033482.webp",
-    "cover": "media/1000033483.png",
+    "cover": "media/1000033542.webp",
     "author": [
       {
         "name": "sm",
@@ -21,9 +21,9 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.2.93",
-      "file_name": "downloads/soahc应用锁-10Pro-3.101.043-0.5.33.bin",
-      "versionCode": 66141
+      "version": "1.2.105",
+      "file_name": "downloads/soahc应用锁-10Pro-3.101.043-0.5.45.bin",
+      "versionCode": 66153
     }
   },
   "ext": {}

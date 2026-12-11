@@ -21,9 +21,15 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.2.111",
-      "file_name": "downloads/soahc应用锁-10Pro-3.101.043-0.5.51.bin",
-      "versionCode": 66159
+      "version": "1.2.117",
+      "file_name": "downloads/soahc应用锁-10Pro-3.101.043-0.5.57.bin",
+      "versionCode": 66165,
+      "updatelogs": [
+        {
+          "version": "1.2.117",
+          "content": "·修复了原生应用无法锁定的问题\n·优化性能，提升稳定性"
+        }
+      ]
     }
   },
   "ext": {}

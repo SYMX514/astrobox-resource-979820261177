@@ -36,11 +36,5 @@
       ]
     }
   },
-  "ext": {
-    "forceUpdate": {
-      "version": "1.3.0",
-      "strategy": "prompt",
-      "reason": "此次版本性能提升巨大，重启率降低90%"
-    }
-  }
+  "ext": {}
 }
